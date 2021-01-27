@@ -5,7 +5,7 @@
 Creating directory:
 
 ![image](https://user-images.githubusercontent.com/60225428/105952641-78239e00-6037-11eb-8bff-0b39f9e22be4.png)
-![image](https://user-images.githubusercontent.com/60225428/105952706-9093b880-6037-11eb-995b-5ff5eb57b874.png)
+![image](https://user-images.githubusercontent.com/60225428/105956262-27af3f00-603d-11eb-8846-b6b9b882e0d4.png)
 Copying files from local to Hadoop hdfs:
 
 ![image](https://user-images.githubusercontent.com/60225428/105952757-a43f1f00-6037-11eb-9a9a-b8967fb94227.png)
@@ -62,4 +62,4 @@ As the concatenated destination file got generated in the local file system. We 
 ![image](https://user-images.githubusercontent.com/60225428/105954392-36e0bd80-603a-11eb-9681-80bd5b6eed0a.png)
 
 Final concatenated file in Hue
-![image](https://user-images.githubusercontent.com/60225428/105954449-49f38d80-603a-11eb-9b71-51040f09c708.png)
+![image](https://user-images.githubusercontent.com/60225428/105956370-53322980-603d-11eb-8d68-680a1c6deaaf.png)
