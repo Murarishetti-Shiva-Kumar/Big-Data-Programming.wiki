@@ -1,5 +1,6 @@
 # Lesson 1: Cloudera (configuration/Hue)
-### Use the given datasets([shakespeare.txt](https://github.com/UMKC-APL-BigDataProgramming/big-data-icp-1-Murarishetti-Shiva-Kumar/files/5878092/shakespeare.txt),[word_list.txt](https://github.com/UMKC-APL-BigDataProgramming/big-data-icp-1-Murarishetti-Shiva-Kumar/files/5878108/word_list.txt))
+### Use the given datasets([shakespeare.txt](https://github.com/Murarishetti-Shiva-Kumar/Big-Data-Programming/files/5882793/shakespeare.txt),[word_list.txt](https://github.com/Murarishetti-Shiva-Kumar/Big-Data-Programming/files/5882781/word_list.txt))
+
 ![image](https://user-images.githubusercontent.com/60225428/105952489-401c5b00-6037-11eb-80b8-559340882e59.png)
 ### Load it in hadoop hdfs
 Creating directory:
@@ -43,9 +44,6 @@ Copying the original first file to Hadoop hdfs:
 ![image](https://user-images.githubusercontent.com/60225428/105953756-562b1b00-6039-11eb-9639-f9af673fb2bb.png)
 ![image](https://user-images.githubusercontent.com/60225428/105953783-6216dd00-6039-11eb-97a6-310f853dd4bf.png)
 ### Create a new text file and load it into hdfs and try to append all three datasets
-Creating new text file:
-
-![image](https://user-images.githubusercontent.com/60225428/105953871-84105f80-6039-11eb-831d-c92609c8150d.png)
 
 Merging the 3files into a single file:
 
