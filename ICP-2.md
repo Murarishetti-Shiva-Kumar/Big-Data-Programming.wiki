@@ -70,10 +70,25 @@ It generates two files in the output folder, one is _SUCCESS and the other is pa
 
 In Mapper we are Splitting the words into tokens, Mapping the tokens generated, filtering the tokens starting with 'a'.
 
-<b> To increase efficiency we are filtering the tokens starting with 'a' in Mapper rather than reducer. This is because Mapper filtered output is stored in local disk, red0000000ucer executes the output of the Mapper from the local disk. <b>
+<b> To increase efficiency we are filtering the tokens starting with 'a' in Mapper rather than reducer. This is because Mapper filtered output is stored in local disk, reducer executes the output of the Mapper from the local disk. <b>
 
 ![image](https://user-images.githubusercontent.com/60225428/106815893-27fd9a80-663a-11eb-8e9f-33aa7d878151.png)
 
 In Reducer, we are aggregating the tokens and generates the word count.
 
 ![image](https://user-images.githubusercontent.com/60225428/106816044-685d1880-663a-11eb-8b37-a15598798d58.png)
+
+## Bonus Question:
+## Determine the prime number in input and print number only once
+
+Creating the class file, exporting it as JAR file. Executing the generated JAR file
+
+![image](https://user-images.githubusercontent.com/60225428/106819142-0226c480-663f-11eb-8837-40fb679df0ed.png)
+
+It generates two files in the output folder, one is _SUCCESS and the other is part-r-00000. The output can be found in part-r-00000.
+
+![image](https://user-images.githubusercontent.com/60225428/106819443-6cd80000-663f-11eb-8641-01b7c0cc9303.png)
+
+In Mapper, we are splitting the given input and generating tokens
+In Reducer, First we are converting the input to integer and performing the logic of prime number. If it is prime number displaying the output as 0 otherwise 1.
+
