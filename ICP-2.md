@@ -70,7 +70,7 @@ It generates two files in the output folder, one is _SUCCESS and the other is pa
 
 In Mapper we are Splitting the words into tokens, Mapping the tokens generated, filtering the tokens starting with 'a'.
 
-<b> To increase efficiency we are filtering the tokens starting with 'a' in Mapper rather than reducer. This is because Mapper filtered output is stored in local disk, reducer executes the output of the Mapper from the local disk. <b>
+<b> To increase efficiency we are filtering the tokens starting with 'a' in Mapper rather than reducer. This is because instead of dual loading i.e: Mapper complete data into local disk then reducer filtering, we are filtering at Mapper phase and output is stored into local disk, reducer executes the output of the Mapper from the local disk. <b>
 
 ![image](https://user-images.githubusercontent.com/60225428/106815893-27fd9a80-663a-11eb-8e9f-33aa7d878151.png)
 
@@ -89,6 +89,12 @@ It generates two files in the output folder, one is _SUCCESS and the other is pa
 
 ![image](https://user-images.githubusercontent.com/60225428/106819443-6cd80000-663f-11eb-8641-01b7c0cc9303.png)
 
-In Mapper, we are splitting the given input and generating tokens
+In Mapper, we are splitting the given input and generating tokens. If there is any repeated values the combiner passes the unique value of the keys to the reducer.
+
+![image](https://user-images.githubusercontent.com/60225428/106822262-6f892400-6644-11eb-8e53-d1a12ac61c6d.png)
+
 In Reducer, First we are converting the input to integer and performing the logic of prime number. If it is prime number displaying the output as 0 otherwise 1.
 
+![image](https://user-images.githubusercontent.com/60225428/106822451-cabb1680-6644-11eb-9290-132d8b2e02e7.png)
+
+![image](https://user-images.githubusercontent.com/60225428/106822474-d3abe800-6644-11eb-88c2-22380cee410b.png)
