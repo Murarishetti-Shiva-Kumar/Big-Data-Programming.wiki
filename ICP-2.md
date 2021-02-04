@@ -38,7 +38,9 @@ Copying the WordCount file from local to HDFS
 
 ![image](https://user-images.githubusercontent.com/60225428/106806435-9720c200-662d-11eb-9d2e-0bc48f289f87.png)
 
-Executing the generated JAR file
+Executing the generated JAR file. i.e: Executing the MapReduce code
+
+![image](https://user-images.githubusercontent.com/60225428/106833337-f7792900-6658-11eb-9b74-0ba99872ab3b.png)
 
 ![image](https://user-images.githubusercontent.com/60225428/106806522-b0c20980-662d-11eb-90fd-b022e08e743d.png)
 
