@@ -25,11 +25,15 @@
 
 1.The order of the matrices are set in the main method as mxn and nxp inside the main method to the configuration.
 
+![image](https://user-images.githubusercontent.com/60225428/107603509-96ba9500-6bf2-11eb-8afb-bb6d44ce8471.png)
+
 2.Inside the mapper function the rows of the first matrix and the columns of the second matrix are retrieved, values are passed in a string separated by ",".
 
 3.String starts with M it is an indication that it is from the Matrix M, String starts with N indicates Matrix N and from there the values of the name of the matrix,row,column,value (M,i,j,Mij) for Matrix M and (N,J,K,Njk) for Matrix N are calculated in a row.
 
 4.After getting the values mentioned in the mapper the reducer takes the values and with the help of the starting value(M or N) it will create two hash maps for both the matrices.
+
+![image](https://user-images.githubusercontent.com/60225428/107603533-ad60ec00-6bf2-11eb-9fd8-838d6486fcf5.png)
 
 5.Then it performs the multiplication operation(Multiplication of row of the first matrix with the column of the second) and stores the values resulting to the positions in the respective i,k values(If a matrix is of the order mxn and another of nxp then the resultant will be of the order mxp).
 
