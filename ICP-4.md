@@ -141,3 +141,5 @@ select M.title,avg(MR.rating) as a from movies M join ratings MR on (M.id=MR.id)
 
 ![image](https://user-images.githubusercontent.com/60225428/108289817-c0287300-7154-11eb-9228-6abcc6f92b10.png)
 ![image](https://user-images.githubusercontent.com/60225428/108289857-d2a2ac80-7154-11eb-8dc8-9d76e35045fc.png)
+
+All the commands can be found in: https://github.com/Murarishetti-Shiva-Kumar/Big-Data-Programming/blob/main/ICP%204/Queries.sql
