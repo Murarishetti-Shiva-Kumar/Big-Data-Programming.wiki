@@ -107,7 +107,7 @@ It gives the results whose attribute value falls in the range mentioned.
 
 ![image](https://user-images.githubusercontent.com/60225428/109897486-63e74800-7c58-11eb-9849-ecc9b52286fe.png)
 
-2. Finds all the data whose overall rating is less than or equal to 4
+2.Finds all the data whose overall rating is less than or equal to 4
 
 ![image](https://user-images.githubusercontent.com/60225428/109897521-72cdfa80-7c58-11eb-8249-0668fe3a9dfb.png)
 
