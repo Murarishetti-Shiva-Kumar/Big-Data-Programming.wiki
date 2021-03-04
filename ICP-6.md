@@ -224,4 +224,4 @@ It helps in combining the queries.
 
 ![image](https://user-images.githubusercontent.com/60225428/109901392-998f2f80-7c5e-11eb-8a75-2f9276da5a35.png)
 
-The schemas and the commands can be found in file: 
+The schemas and commands can be found in file: https://github.com/Murarishetti-Shiva-Kumar/Big-Data-Programming/blob/main/ICP%206/Commands.txt
