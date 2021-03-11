@@ -8,7 +8,7 @@
 
 3.Extract it in your local system
 
-4.Add environment variable CASSNADRA_HOME with value "C:\apache-cassandra-3.11.6"
+4.Add environment variable CASSNADRA_HOME with value "C:\apache-cassandra-3.11.10"
 
 5.Navigate to "C:\apache-cassandra-3.11.10\bin" folder
 
