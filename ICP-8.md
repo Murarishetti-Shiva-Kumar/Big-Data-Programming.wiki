@@ -95,5 +95,24 @@ output after reduce phase
 ## Secondary Sorting in Map Reduce
 Secondary sorting is used to sort the values in the reducer phase. Take any input of your interest and perform secondary sorting on it.
 
+file called "SecondarySort.scala" which has the code for Secondary Sorting as shown in below.
+
+![image](https://user-images.githubusercontent.com/60225428/111696059-d2540a80-8801-11eb-9e7e-a32c73b4a6fa.png)
+
 Create an input file with some data inside it
+
+![image](https://user-images.githubusercontent.com/60225428/111695484-2a3e4180-8801-11eb-810a-b88c46c002e9.png)
+
+Grouping the data with the key-value pairs and mapping the data correspondingly
+
+![image](https://user-images.githubusercontent.com/60225428/111695678-5c4fa380-8801-11eb-8158-1e2bed5d0939.png)
+
+setting the partitions or the number of reducers to 1 to match the output given.(The default reducers or partitions is 2)
+
+![image](https://user-images.githubusercontent.com/60225428/111695991-b81a2c80-8801-11eb-9a02-0240e26d53ea.png)
+
+output after partition is as follows.
+![image](https://user-images.githubusercontent.com/60225428/111695787-74bfbe00-8801-11eb-86e9-bea0d5a18e88.png)
+
+![image](https://user-images.githubusercontent.com/60225428/111695844-85703400-8801-11eb-832e-7b35d954451a.png)
 
