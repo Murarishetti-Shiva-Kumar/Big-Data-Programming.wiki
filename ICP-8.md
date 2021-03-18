@@ -32,7 +32,7 @@
 
 ![image](https://user-images.githubusercontent.com/60225428/111677676-6ff10f00-87ed-11eb-9a49-830d7439423c.png)
 
-4.Now put the dependencies inside the build.sbt folder
+4.Now put the dependencies inside the build.sbt file
 
 scalaVersion := "2.11.8"
 
@@ -92,7 +92,7 @@ output after reduce phase
 
 3.The count() function is used to calculate the number of words in the input .Here the input contains all the values in the words.
 
-## Secondary Sorting in Map Reduce
+## 2. Secondary Sorting in Map Reduce
 Secondary sorting is used to sort the values in the reducer phase. Take any input of your interest and perform secondary sorting on it.
 
 file called "SecondarySort.scala" which has the code for Secondary Sorting as shown in below.
@@ -111,8 +111,8 @@ setting the partitions or the number of reducers to 1 to match the output given.
 
 ![image](https://user-images.githubusercontent.com/60225428/111695991-b81a2c80-8801-11eb-9a02-0240e26d53ea.png)
 
-output after partition is as follows.
+output after partition is
+
 ![image](https://user-images.githubusercontent.com/60225428/111695787-74bfbe00-8801-11eb-86e9-bea0d5a18e88.png)
 
 ![image](https://user-images.githubusercontent.com/60225428/111695844-85703400-8801-11eb-832e-7b35d954451a.png)
-
