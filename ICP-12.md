@@ -1,6 +1,6 @@
-### Lesson Plan12: Graph Frames and GraphX
+## Lesson Plan12: Graph Frames and GraphX
 
-### Lesson Plan Description: Distributed Collection of Data
+## Lesson Plan Description: Distributed Collection of Data
 
 ### Part – 1:
 
